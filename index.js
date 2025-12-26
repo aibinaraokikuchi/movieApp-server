@@ -17,7 +17,7 @@ app.use(express.json());
 
 const corsOptions = {
 
-	origin: ['http://localhost:8000', 'http://localhost:5173'],
+	origin: ['http://localhost:8000', 'http://localhost:5173', 'https://movie-app-client-green-kappa.vercel.app'],
 	credentials: true,
 	optionsSuccessStatus: 200
 };
